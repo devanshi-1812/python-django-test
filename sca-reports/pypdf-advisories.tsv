@@ -1,0 +1,114 @@
+PYSEC-2026-1827	pypdf has possible Infinite Loop when processing outlines/bookmarks	6.6.2	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-1828	pypdf has possible long runtimes for malformed startxref	6.6.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-1829	pypdf has possible long runtimes for missing /Root object with large /Size values	6.6.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-1831	pypdf can exhaust RAM via manipulated LZWDecode streams	6.1.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-1832	pypdf's LZWDecode streams be manipulated to exhaust RAM	6.4.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-1833	pypdf possibly loops infinitely when reading DCT inline images without EOF marker	6.1.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-3004	pypdf: Possible long runtimes for zero-only width values in cross-reference streamsuntimes for zero-only width values in cross-reference streams	6.12.0	CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3005	pypdf has a possible infinite loop when loading circular /Prev entries in cross-reference streams	6.7.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-3006	pypdf: Manipulated XMP metadata entity declarations can exhaust RAM	6.10.0	CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L;CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3007	pypdf: Possible long runtimes for wrong size values in incremental mode	6.10.2	CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3009	pypdf: Possible infinite loop when retrieving fonts for layout-mode text extraction	6.13.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3010	pypdf: Inefficient decoding of FlateDecode PNG predictor streams	6.12.2	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3011	pypdf: Manipulated FlateDecode predictor parameters can exhaust RAM	6.10.2	CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3012	pypdf: Possible infinite loop during recovery attempts in DictionaryObject.read_from_stream	6.9.2	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-3013	pypdf has a possible infinite loop when processing TreeObject	6.7.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3014	pypdf vulnerable to inefficient decoding of ASCIIHexDecode streams	6.7.5	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3015	pypdf possibly has long runtimes for malformed FlateDecode streams	6.7.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3016	pypdf: Possible large memory usage for large offsets for layout mode text	6.12.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3017	pypdf: Manipulated RunLengthDecode streams can exhaust RAM	6.7.4	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3018	pypdf: Possible infinite loop when processing threads/articles in writer	6.13.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3019	pypdf: manipulated stream length values can exhaust RAM	6.8.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3020	pypdf: Possible large memory usage for form XObjects during text extraction	6.12.2	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3021	pypdf has long runtimes for wrong size values in cross-reference and object streams	6.10.1	CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3022	pypdf: Possible infinite loop when processing outlines/bookmarks in writer	6.13.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3023	pypdf has inefficient decoding of array-based streams	6.9.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3024	pypdf has possible long runtimes/large memory usage for large /ToUnicode streams	6.7.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3025	pypdf: Manipulated XMP metadata streams can exhaust RAM	6.12.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3026	pypdf: Manipulated FlateDecode image dimensions can exhaust RAM	6.10.2	CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3027	pypdf: Manipulated FlateDecode XFA streams can exhaust RAM	6.7.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+PYSEC-2026-3610	pypdf: Possible long runtimes for repeated malformed cross-reference entries 	6.14.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3611	pypdf: Possible large memory usage for wrong image dimensions	6.14.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3612	pypdf: Possible infinite loop for not terminated inline images	6.14.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3613	pypdf: Possible infinite loop for not terminated inline images (ASCII85 and ASCIIHex filter)	6.14.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-3655	pypdf: Possible large memory usage for large /ToUnicode streams	6.15.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3656	pypdf: Possible long runtimes/large memory usage for large CID font width ranges	6.15.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3910	pypdf: Possible long runtimes/large memory usage when retrieving outlines	6.16.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3911	pypdf: Possible long runtimes/large memory usage when extracting XForm objects	6.16.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3912	pypdf: Inefficient handling of non-whitespace inputs in read_until_whitespace	6.15.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+PYSEC-2026-3913	pypdf: Possible infinite loop for TreeObject.insert_child	6.16.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4153	pypdf: Possible long runtimes/large memory usage when parsing indirect objects	6.18.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4154	pypdf: Possible large memory usage for large /ToUnicode streams (Follow-up 2)	6.18.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4155	pypdf: Possible large memory usage when parsing font data	6.18.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4156	pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up)	6.18.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4157	pypdf: Possible long runtimes when generating appearance streams	6.19.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4158	pypdf: Possible large memory usage when retrieving Roman page labels	6.17.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4159	pypdf: Possible long runtimes with large amount of embedded files	6.19.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+PYSEC-2026-4160	pypdf: Possible large memory usage when retrieving alphabetical page labels	6.19.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-23w6-3w8w-8484	pypdf: Possible long runtimes/large memory usage when retrieving outlines	6.16.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-248m-82v9-q6g6	pypdf: Possible long runtimes for zero-only width values in cross-reference streamsuntimes for zero-only width values in cross-reference streams	6.12.0	CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-2q4j-m29v-hq73	pypdf has possible Infinite Loop when processing outlines/bookmarks	6.6.2	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-2rw7-x74f-jg35	pypdf has a possible infinite loop when loading circular /Prev entries in cross-reference streams	6.7.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U
+GHSA-39mj-jf6j-2qj3	pypdf: Possible infinite loop when hitting EOF in standard xref table	6.20.0	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-3crg-w4f6-42mx	pypdf: Manipulated XMP metadata entity declarations can exhaust RAM	6.10.0	CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L;CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-42gh-23hr-vphw	pypdf has possible long runtimes when retrieving page labels	6.21.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-4f6g-68pf-7vhv	pypdf has possible long runtimes for malformed startxref	6.6.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U
+GHSA-4pxv-j86v-mhcw	pypdf: Possible long runtimes for wrong size values in incremental mode	6.10.2	CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-4vqv-7265-gm2w	pypdf has possible large memory usage for exceptions in strict mode	6.21.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-4xc4-762w-m6cg	pypdf has possible long runtimes for missing /Root object with large /Size values	6.6.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U
+GHSA-52x6-gq3r-vpf4	pypdf: Possible infinite loop when retrieving fonts for layout-mode text extraction	6.13.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-55h5-xmcq-c37v	pypdf: Possible long runtimes for repeated malformed cross-reference entries 	6.14.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-5849-834g-hvw5	pypdf has possible infinite loop when hitting EOF in standard xref table during trailer search	6.21.4	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-5hgr-hg42-57jg	pypdf: Inefficient decoding of FlateDecode PNG predictor streams	6.12.2	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-5hx5-vpf9-5wcv	pypdf: Unvalidated JPEG image data loading	6.21.1	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-5jq2-8x83-x246	pypdf: Possible long runtimes/large memory usage when parsing indirect objects	6.18.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-5qjq-93h5-hrgp	pypdf: Possible large memory usage for wrong image dimensions	6.14.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-5xf7-4p34-54qr	pypdf: Possible infinite loop for not terminated inline images	6.14.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-62m5-6wh8-28x7	pypdf has possible long runtimes/large memory usage for encrypted PDF files	6.21.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-6c7f-9265-g8fw	pypdf: Possible long runtimes for repeated references to the same missing object	6.21.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-6vvc-x485-93v7	pypdf: Possible long runtimes/large memory usage when retrieving form fields	6.21.0	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-763m-79hh-57f2	pypdf: Possible long runtimes/large memory usage when extracting XForm objects	6.16.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-7gw9-cf7v-778f	pypdf: Manipulated FlateDecode predictor parameters can exhaust RAM	6.10.2	CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-7mh2-4gg2-979f	pypdf: Possible large memory usage for streams with multiple filters	6.20.0	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-87mj-5ggw-8qc3	pypdf: Possible infinite loop during recovery attempts in DictionaryObject.read_from_stream	6.9.2	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+GHSA-996q-pr4m-cvgq	pypdf has a possible infinite loop when processing TreeObject	6.7.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-9m86-7pmv-2852	pypdf vulnerable to inefficient decoding of ASCIIHexDecode streams	6.7.5	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-9mvc-8737-8j8h	pypdf possibly has long runtimes for malformed FlateDecode streams	6.7.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-9mx8-4j7g-633p	pypdf: Possible infinite loop when removing tree items	6.20.1	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-cgf9-327m-v77c	pypdf: Possible large memory usage when parsing content streams	6.21.0	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-cggf-277g-3q54	pypdf has possible large memory usage when parsing page tree	6.21.4	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-cj93-chg6-vgv8	pypdf: Possible large memory usage for large offsets for layout mode text	6.12.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-f2v5-7jq9-h8cg	pypdf: Manipulated RunLengthDecode streams can exhaust RAM	6.7.4	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-f54x-cmq8-qg57	pypdf: Possible large memory usage when parsing arrays and dictionaries	6.21.0	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-fc8x-2rww-xw9m	pypdf: Inefficient handling of non-whitespace inputs in read_until_whitespace	6.15.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-fp3f-mc75-235c	pypdf: Possible large memory usage for large /ToUnicode streams	6.15.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-fp3h-c4fm-7vvf	pypdf: Possible large memory usage for large /ToUnicode streams (Follow-up 2)	6.18.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-fwg2-594c-jp42	pypdf: Possible long runtimes/large memory usage for large CID font width ranges	6.15.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-g867-7843-wf8q	pypdf: Possible infinite loop for not terminated inline images (ASCII85 and ASCIIHex filter)	6.14.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-g9cg-prrw-2r8q	pypdf: Possible large memory usage when parsing font data	6.18.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-g9xf-7f8q-9mcj	pypdf: Possible infinite loop when processing threads/articles in writer	6.13.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-gmh7-3g9r-mjh5	pypdf: Possible long runtimes for large xref table header limits	6.21.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-hqmh-ppp3-xvm7	pypdf: manipulated stream length values can exhaust RAM	6.8.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-j543-4vmf-qm7v	pypdf: Possible large memory usage for form XObjects during text extraction	6.12.2	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-jfx9-29x2-rv3j	pypdf can exhaust RAM via manipulated LZWDecode streams	6.1.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+GHSA-jj6c-8h6c-hppx	pypdf has long runtimes for wrong size values in cross-reference and object streams	6.10.1	CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-jm82-fx9c-mx94	pypdf: Missing stream length values ignore defined limits	6.13.3	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-jp53-mhqp-8xcg	pypdf: Possible infinite loop for TreeObject.insert_child	6.16.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-jr96-gvgh-j3r4	pypdf: Possible long runtimes for repeated malformed cross-reference entries (Follow-up)	6.21.2	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-jw7q-gvrg-4vj3	pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up)	6.18.1	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-m2v9-299j-rv96	pypdf: Possible infinite loop when processing outlines/bookmarks in writer	6.13.0	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-m449-cwjh-6pw7	pypdf's LZWDecode streams be manipulated to exhaust RAM	6.4.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+GHSA-mfr5-77xh-9j7h	pypdf has possible infinite loop when cloning dictionaries	6.21.4	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-php9-fj8v-98fj	pypdf: Possible long runtimes when generating appearance streams	6.19.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-qfv9-64jg-mh7p	pypdf: Possible infinite loop in PdfWriter.find_outline_item	6.20.1	CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-qpxp-75px-xjcp	pypdf has inefficient decoding of array-based streams	6.9.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+GHSA-qv6h-rv94-w285	pypdf: Possible large memory usage when retrieving Roman page labels	6.17.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-v247-6f48-mgcj	pypdf: Possible long runtimes with large amount of embedded files	6.19.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-vr63-x8vc-m265	pypdf possibly loops infinitely when reading DCT inline images without EOF marker	6.1.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U
+GHSA-vxwm-8m4v-3m2w	 pypdf allows excessive memory use through crafted CMap entries	7.2.0	CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H;CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-w23x-9jrw-r45c	pypdf: Possible large memory usage when retrieving alphabetical page labels	6.19.0	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-wgvp-vg3v-2xq3	pypdf has possible long runtimes/large memory usage for large /ToUnicode streams	6.7.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-wjqc-6w8f-h24c	pypdf: Manipulated XMP metadata streams can exhaust RAM	6.12.1	CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-x284-j5p8-9c5p	pypdf: Manipulated FlateDecode image dimensions can exhaust RAM	6.10.2	CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H;CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-x3rh-gjgm-fmqc	pypdf has possible large memory usage when parsing cross-reference streams	6.21.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+GHSA-x7hp-r3qg-r3cj	pypdf: Manipulated FlateDecode XFA streams can exhaust RAM	6.7.3	CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U

@@ -1,0 +1,155 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:0b62b7b7-8f06-4ac3-ba42-c2f3a1354e6b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T06:10:51+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "95c51654-3985-4a45-98e4-d8a6565e0fdd",
+      "type": "application",
+      "name": ".",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "6ae7e04e-51c8-4c5a-a676-c249c6682576",
+      "type": "application",
+      "name": "requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/django@6.0.7",
+      "type": "library",
+      "name": "Django",
+      "version": "6.0.7",
+      "purl": "pkg:pypi/django@6.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/djangorestframework@3.17.1",
+      "type": "library",
+      "name": "djangorestframework",
+      "version": "3.17.1",
+      "purl": "pkg:pypi/djangorestframework@3.17.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pypdf@6.1.1",
+      "type": "library",
+      "name": "pypdf",
+      "version": "6.1.1",
+      "purl": "pkg:pypi/pypdf@6.1.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/python-dotenv@1.0.1",
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.0.1",
+      "purl": "pkg:pypi/python-dotenv@1.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/requests@2.32.3",
+      "type": "library",
+      "name": "requests",
+      "version": "2.32.3",
+      "purl": "pkg:pypi/requests@2.32.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "6ae7e04e-51c8-4c5a-a676-c249c6682576",
+      "dependsOn": [
+        "pkg:pypi/django@6.0.7",
+        "pkg:pypi/djangorestframework@3.17.1",
+        "pkg:pypi/pypdf@6.1.1",
+        "pkg:pypi/python-dotenv@1.0.1",
+        "pkg:pypi/requests@2.32.3"
+      ]
+    },
+    {
+      "ref": "95c51654-3985-4a45-98e4-d8a6565e0fdd",
+      "dependsOn": [
+        "6ae7e04e-51c8-4c5a-a676-c249c6682576"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django@6.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/djangorestframework@3.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pypdf@6.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-dotenv@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests@2.32.3",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}
